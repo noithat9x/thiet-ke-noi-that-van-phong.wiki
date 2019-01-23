@@ -25,3 +25,4 @@ Với một số thông tin và giới thiệu mẫu thiết kế nội thất v
 * [Bộ ảnh thiết kế văn phòng Golden Light Hà Nội
 ](https://archinect.com/firms/project/150077835/b-nh-thi-t-k-v-n-ph-ng-golden-light-h-n-i/150118189)
 * [Bộ ảnh thiết kế nội thất văn phòng BDS Tuần Châu](https://gallery.autodesk.com/projects/136214/bo-anh-thiet-ke-noi-that-van-phong-bds-tuan-chau)
+* [Bộ ảnh thiết kế văn phòng đẹp và ấn tượng từ 9X Interior](https://www.flickr.com/groups/44124468667@N01/discuss/72157675849380597/)
