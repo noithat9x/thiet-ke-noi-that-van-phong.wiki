@@ -19,7 +19,7 @@ Mẫu thiết kế nội thất văn phòng hiện đại hướng tới không 
 
 
 Thiết kế nội thất văn phòng hiện đại không thể thiếu khu vực nghỉ ngơi và thư giãn cho nhân viên. Tùy thuộc vào diện tích mặt bằng mà cách bố trí khu vực này có diện tích lớn hay nhỏ. Văn phòng hiện đại phải đáp ứng các nhu cầu thiết yếu của nhân viên. Mẫu thiết kế khu vực thư giãn khá đơn giản và thông thoáng. Với bố trí tủ kệ đựng các loại nước uống và vật dụng pha chế cần thiết. Bên cạnh là các ghế ngồi có màu sắc sinh động và tự nhiên nhất. Kết hợp chúng lại sẽ tạo nên không gian thư giãn, giảm ngay căng thẳng trong công việc cho nhân viên.
-Với một số thông tin và giới thiệu mẫu thiết kế nội thất văn phòng hiện đại. Hy vọng các bạn sẽ có thêm kiến thức để xây dựng ý tưởng hoàn hảo cho nội thất văn phòng. Nếu khách hàng có nhu cầu thiết kế nội thất văn phòng. 
+Với một số thông tin và giới thiệu mẫu thiết kế nội thất văn phòng hiện đại từ các kiến trúc sư [9X Interior](https://noithat9x.vn/thiet-ke-va-thi-cong-noi-that-van-phong/). Hy vọng các bạn sẽ có thêm kiến thức để xây dựng ý tưởng hoàn hảo cho nội thất văn phòng. Nếu khách hàng có nhu cầu thiết kế nội thất văn phòng. 
 
 **Tham khảo liên kết ngoài:**
 * [[Bật mí] 4 chìa khóa vàng cho thi công nội thất văn phòng đẹp, chuyên nghiệp](https://www.linkedin.com/pulse/thi-cong-noi-van-phong-sy-nguyen/)
