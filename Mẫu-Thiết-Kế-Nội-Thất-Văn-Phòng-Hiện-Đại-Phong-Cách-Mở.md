@@ -22,5 +22,6 @@ Thiết kế nội thất văn phòng hiện đại không thể thiếu khu v�
 Với một số thông tin và giới thiệu mẫu thiết kế nội thất văn phòng hiện đại từ các kiến trúc sư [9X Interior](https://noithat9x.vn/thiet-ke-va-thi-cong-noi-that-van-phong/). Hy vọng các bạn sẽ có thêm kiến thức để xây dựng ý tưởng hoàn hảo cho nội thất văn phòng. Nếu khách hàng có nhu cầu thiết kế nội thất văn phòng. 
 
 **Tham khảo liên kết ngoài:**
-* [[Bật mí] 4 chìa khóa vàng cho thi công nội thất văn phòng đẹp, chuyên nghiệp](https://www.linkedin.com/pulse/thi-cong-noi-van-phong-sy-nguyen/)
-* [[Khám phá] 18+ mẫu thiết kế nội thất văn phòng hiện đại cho start-ups](https://www.linkedin.com/pulse/thiet-ke-noi-van-phong-sy-nguyen/)
+* [Bộ ảnh thiết kế văn phòng Golden Light Hà Nội
+](https://archinect.com/firms/project/150077835/b-nh-thi-t-k-v-n-ph-ng-golden-light-h-n-i/150118189)
+* [Bộ ảnh thiết kế nội thất văn phòng BDS Tuần Châu](https://gallery.autodesk.com/projects/136214/bo-anh-thiet-ke-noi-that-van-phong-bds-tuan-chau)
